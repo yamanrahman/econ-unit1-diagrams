@@ -1,0 +1,807 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoNotes | AS Unit 1 Diagrams — Markets in Action</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#faf8f4;--bg2:#f3f0ea;--surface:#fff;--accent:#1b5cb5;--red:#b51b1b;--green:#1a7a3f;--purple:#7b1bb5;--gold:#b5841b;--text:#1a1810;--text2:#3d3a30;--muted:#8a8070;--border:#ddd9d0;}
+*{margin:0;padding:0;box-sizing:border-box;}
+body{background:var(--bg);color:var(--text);font-family:'DM Sans',sans-serif;line-height:1.6;}
+header{background:var(--surface);border-bottom:2px solid var(--border);padding:1rem 2rem;display:flex;align-items:center;gap:1rem;position:sticky;top:0;z-index:50;}
+.hlogo{font-family:'DM Mono',monospace;font-size:.68rem;color:var(--accent);letter-spacing:.18em;text-transform:uppercase;}
+.htag{background:var(--accent);color:#fff;font-family:'DM Mono',monospace;font-size:.62rem;padding:.2rem .65rem;border-radius:2px;}
+.htitle{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:700;}
+main{max-width:1100px;margin:0 auto;padding:2rem 1.5rem 6rem;}
+.page-title{font-family:'Cormorant Garamond',serif;font-size:2.8rem;font-weight:700;margin-bottom:.4rem;}
+.page-title em{color:var(--accent);font-style:italic;}
+.page-sub{color:var(--muted);font-size:.9rem;margin-bottom:2.5rem;}
+.diagram-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;}
+.diagram-card{background:var(--surface);border:1.5px solid var(--border);border-radius:5px;overflow:hidden;}
+.diagram-card.wide{grid-column:1/-1;}
+.d-header{background:var(--bg2);padding:.8rem 1.2rem;border-bottom:1.5px solid var(--border);display:flex;align-items:center;gap:.75rem;}
+.d-num{font-family:'DM Mono',monospace;font-size:.62rem;color:var(--accent);background:rgba(27,92,181,.1);padding:.18rem .5rem;border-radius:3px;}
+.d-title{font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-weight:700;}
+.d-body{padding:1.2rem;}
+.d-body svg{width:100%;height:auto;display:block;margin-bottom:1rem;}
+.d-explain{font-size:.83rem;color:var(--text2);line-height:1.7;}
+.d-explain strong{color:var(--accent);}
+.d-explain ul{padding-left:1.2rem;margin:.4rem 0;}
+.d-explain li{margin-bottom:.22rem;}
+.exam-tip{background:rgba(181,69,27,.05);border-left:3px solid #b5451b;padding:.6rem .9rem;margin-top:.8rem;font-size:.8rem;color:var(--text2);border-radius:0 3px 3px 0;}
+.exam-tip::before{content:'★ EXAM TIP: ';font-weight:700;color:#b5451b;font-family:'DM Mono',monospace;font-size:.68rem;}
+.section-label{font-family:'DM Mono',monospace;font-size:.65rem;color:#fff;background:var(--accent);padding:.4rem .9rem;margin:2rem 0 1rem;border-radius:2px;display:inline-block;letter-spacing:.1em;text-transform:uppercase;}
+@media(max-width:760px){.diagram-grid{grid-template-columns:1fr;}.diagram-card.wide{grid-column:1;}}
+</style>
+</head>
+<body>
+<header>
+  <span class="hlogo">EcoNotes</span>
+  <span class="htag">AS · Unit 1</span>
+  <span class="htitle">Markets in Action — Diagram Reference</span>
+</header>
+<main>
+<div class="page-title">AS Unit 1 <em>Diagrams</em></div>
+<p class="page-sub">All 14 diagrams required for Pearson Edexcel IAL AS Economics Unit 1 (WEC11/01) — with step-by-step explanation for each.</p>
+
+<div class="section-label">1.3.1 — Introductory Concepts</div>
+<div class="diagram-grid">
+
+<!-- DIAGRAM 1: PPF -->
+<div class="diagram-card">
+  <div class="d-header"><span class="d-num">1.1</span><span class="d-title">Production Possibility Frontier (PPF)</span></div>
+  <div class="d-body">
+    <svg viewBox="0 0 500 380" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#3d3a30"/></marker>
+      </defs>
+      <!-- Axes -->
+      <line x1="60" y1="320" x2="450" y2="320" stroke="#3d3a30" stroke-width="1.8" marker-end="url(#arr)"/>
+      <line x1="60" y1="320" x2="60" y2="30" stroke="#3d3a30" stroke-width="1.8" marker-end="url(#arr)"/>
+      <!-- Axis labels -->
+      <text x="455" y="324" font-family="DM Sans" font-size="13" fill="#3d3a30">Consumer goods</text>
+      <text x="10" y="30" font-family="DM Sans" font-size="13" fill="#3d3a30" transform="rotate(-90,20,185)">Capital goods</text>
+      <!-- PPF curve (concave to origin) -->
+      <path d="M 75 60 Q 420 65 405 315" stroke="#1b5cb5" stroke-width="2.5" fill="none"/>
+      <!-- Points on PPF -->
+      <circle cx="240" cy="168" r="5" fill="#1b5cb5"/>
+      <text x="248" y="164" font-family="DM Sans" font-size="12" fill="#1b5cb5">A (on PPF — efficient)</text>
+      <!-- Point inside PPF -->
+      <circle cx="170" cy="220" r="5" fill="#b5451b"/>
+      <text x="130" y="244" font-family="DM Sans" font-size="12" fill="#b5451b">B (inside — inefficient)</text>
+      <!-- Point outside PPF -->
+      <circle cx="340" cy="100" r="5" fill="#8a8070"/>
+      <text x="348" y="96" font-family="DM Sans" font-size="12" fill="#8a8070">C (outside — unattainable)</text>
+      <!-- Shifted PPF (outward = growth) -->
+      <path d="M 75 32 Q 450 38 435 315" stroke="#1a7a3f" stroke-width="1.8" fill="none" stroke-dasharray="8,4"/>
+      <text x="428" y="280" font-family="DM Sans" font-size="11" fill="#1a7a3f">PPF₂ (growth)</text>
+      <text x="380" y="62" font-family="DM Sans" font-size="11" fill="#1b5cb5">PPF₁</text>
+      <!-- Opportunity cost arrow -->
+      <line x1="240" y1="168" x2="310" y2="210" stroke="#b5451b" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#arr)"/>
+      <text x="312" y="205" font-family="DM Mono" font-size="10" fill="#b5451b">Opp. cost</text>
+      <!-- Origin label -->
+      <text x="44" y="335" font-family="DM Sans" font-size="12" fill="#3d3a30">O</text>
+    </svg>
+    <div class="d-explain">
+      <strong>What it shows:</strong> The PPF shows all combinations of two goods that an economy can produce when all resources are fully and efficiently employed.
+      <ul>
+        <li><strong>Point A (on curve):</strong> Productively efficient — all resources fully used</li>
+        <li><strong>Point B (inside):</strong> Inefficient — underemployment of resources (recession)</li>
+        <li><strong>Point C (outside):</strong> Currently unattainable with existing resources/technology</li>
+        <li><strong>PPF₂ (dashed):</strong> Outward shift = economic growth (more capital, better tech, skilled immigration)</li>
+        <li><strong>Opportunity cost:</strong> Moving along the PPF — producing more of one good requires giving up some of the other</li>
+      </ul>
+      <div class="exam-tip">Label both axes with specific goods, not just "Good X/Y." Show the shift with a dashed line and label it PPF₂. Always state the cause of the shift (e.g. "new technology improves productivity of all industries").</div>
+    </div>
+  </div>
+</div>
+
+<!-- DIAGRAM 2: DEMAND CURVE -->
+<div class="diagram-card">
+  <div class="d-header"><span class="d-num">1.2</span><span class="d-title">Demand Curve — Movement vs Shift</span></div>
+  <div class="d-body">
+    <svg viewBox="0 0 500 380" xmlns="http://www.w3.org/2000/svg">
+      <defs><marker id="arr2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#3d3a30"/></marker></defs>
+      <line x1="60" y1="320" x2="450" y2="320" stroke="#3d3a30" stroke-width="1.8" marker-end="url(#arr2)"/>
+      <line x1="60" y1="320" x2="60" y2="30" stroke="#3d3a30" stroke-width="1.8" marker-end="url(#arr2)"/>
+      <text x="460" y="324" font-family="DM Sans" font-size="13" fill="#3d3a30">Q</text>
+      <text x="48" y="22" font-family="DM Sans" font-size="13" fill="#3d3a30">P</text>
+      <!-- D1 original demand -->
+      <line x1="90" y1="60" x2="400" y2="300" stroke="#1b5cb5" stroke-width="2.5"/>
+      <text x="405" y="298" font-family="DM Sans" font-size="13" fill="#1b5cb5" font-weight="600">D₁</text>
+      <!-- D2 rightward shift (increase in demand) -->
+      <line x1="160" y1="60" x2="440" y2="280" stroke="#1b5cb5" stroke-width="2" stroke-dasharray="7,4"/>
+      <text x="438" y="275" font-family="DM Sans" font-size="13" fill="#1b5cb5">D₂</text>
+      <!-- D0 leftward shift (decrease in demand) -->
+      <line x1="60" y1="120" x2="310" y2="300" stroke="#1b5cb5" stroke-width="2" stroke-dasharray="4,4"/>
+      <text x="315" y="298" font-family="DM Sans" font-size="13" fill="#1b5cb5">D₀</text>
+      <!-- Shift arrows -->
+      <path d="M 255 160 L 300 145" stroke="#1a7a3f" stroke-width="1.5" marker-end="url(#arr2)"/>
+      <text x="245" y="155" font-family="DM Mono" font-size="10" fill="#1a7a3f">Shift right</text>
+      <path d="M 205 180 L 165 195" stroke="#b5451b" stroke-width="1.5" marker-end="url(#arr2)"/>
+      <text x="170" y="175" font-family="DM Mono" font-size="10" fill="#b5451b">Shift left</text>
+      <!-- Point A on D1 -->
+      <circle cx="200" cy="190" r="5" fill="#1b5cb5"/>
+      <text x="208" y="188" font-family="DM Sans" font-size="11" fill="#3d3a30">A</text>
+      <!-- Movement along D1 -->
+      <circle cx="295" cy="262" r="5" fill="#b5451b"/>
+      <text x="303" y="260" font-family="DM Sans" font-size="11" fill="#3d3a30">B</text>
+      <path d="M 208 198 Q 250 230 287 254" stroke="#b5451b" stroke-width="1.3" fill="none" stroke-dasharray="4,3" marker-end="url(#arr2)"/>
+      <text x="240" y="248" font-family="DM Mono" font-size="10" fill="#b5451b">Movement (P↓)</text>
+      <!-- Price lines to A and B -->
+      <line x1="60" y1="190" x2="200" y2="190" stroke="#8a8070" stroke-width="1" stroke-dasharray="3,3"/>
+      <line x1="200" y1="190" x2="200" y2="320" stroke="#8a8070" stroke-width="1" stroke-dasharray="3,3"/>
+      <text x="46" y="194" font-family="DM Sans" font-size="11" fill="#8a8070">P₁</text>
+      <text x="196" y="334" font-family="DM Sans" font-size="11" fill="#8a8070">Q₁</text>
+      <line x1="60" y1="262" x2="295" y2="262" stroke="#b5451b" stroke-width="1" stroke-dasharray="3,3"/>
+      <line x1="295" y1="262" x2="295" y2="320" stroke="#b5451b" stroke-width="1" stroke-dasharray="3,3"/>
+      <text x="46" y="266" font-family="DM Sans" font-size="11" fill="#b5451b">P₂</text>
+      <text x="291" y="334" font-family="DM Sans" font-size="11" fill="#b5451b">Q₂</text>
+      <text x="44" y="335" font-family="DM Sans" font-size="12" fill="#3d3a30">O</text>
+    </svg>
+    <div class="d-explain">
+      <strong>Movement along D₁ (A→B):</strong> Caused only by a change in the good's own price. Price falls from P₁ to P₂ → quantity demanded extends from Q₁ to Q₂ (extension of demand).
+      <ul>
+        <li><strong>Shift right to D₂:</strong> Increase in demand at every price — caused by: ↑ income (normal good), ↑ price of substitute, ↓ price of complement, more advertising, population growth, change in taste</li>
+        <li><strong>Shift left to D₀:</strong> Decrease in demand — caused by opposite factors</li>
+      </ul>
+      <div class="exam-tip">Never say "demand increases because price falls" — that's a movement, not a shift. A shift = new curve. A movement = along existing curve.</div>
+    </div>
+  </div>
+</div>
+
+<!-- DIAGRAM 3: SUPPLY CURVE -->
+<div class="diagram-card">
+  <div class="d-header"><span class="d-num">1.3</span><span class="d-title">Supply Curve — Movement vs Shift</span></div>
+  <div class="d-body">
+    <svg viewBox="0 0 500 380" xmlns="http://www.w3.org/2000/svg">
+      <defs><marker id="arr3" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#3d3a30"/></marker></defs>
+      <line x1="60" y1="320" x2="450" y2="320" stroke="#3d3a30" stroke-width="1.8" marker-end="url(#arr3)"/>
+      <line x1="60" y1="320" x2="60" y2="30" stroke="#3d3a30" stroke-width="1.8" marker-end="url(#arr3)"/>
+      <text x="460" y="324" font-family="DM Sans" font-size="13" fill="#3d3a30">Q</text>
+      <text x="48" y="22" font-family="DM Sans" font-size="13" fill="#3d3a30">P</text>
+      <!-- S1 original supply -->
+      <line x1="90" y1="300" x2="400" y2="60" stroke="#b51b1b" stroke-width="2.5"/>
+      <text x="405" y="56" font-family="DM Sans" font-size="13" fill="#b51b1b" font-weight="600">S₁</text>
+      <!-- S2 rightward shift (increase supply) -->
+      <line x1="160" y1="300" x2="440" y2="70" stroke="#b51b1b" stroke-width="2" stroke-dasharray="7,4"/>
+      <text x="438" y="66" font-family="DM Sans" font-size="13" fill="#b51b1b">S₂</text>
+      <!-- S0 leftward shift (decrease supply) -->
+      <line x1="60" y1="240" x2="310" y2="60" stroke="#b51b1b" stroke-width="2" stroke-dasharray="4,4"/>
+      <text x="315" y="56" font-family="DM Sans" font-size="13" fill="#b51b1b">S₀</text>
+      <!-- Shift arrows -->
+      <path d="M 268 178 L 318 172" stroke="#1a7a3f" stroke-width="1.5" marker-end="url(#arr3)"/>
+      <text x="248" y="172" font-family="DM Mono" font-size="10" fill="#1a7a3f">Shift right</text>
+      <path d="M 222 198 L 175 194" stroke="#b5451b" stroke-width="1.5" marker-end="url(#arr3)"/>
+      <text x="180" y="215" font-family="DM Mono" font-size="10" fill="#b5451b">Shift left</text>
+      <!-- Point A and movement to B -->
+      <circle cx="245" cy="180" r="5" fill="#b51b1b"/>
+      <text x="253" y="178" font-family="DM Sans" font-size="11" fill="#3d3a30">A</text>
+      <circle cx="320" cy="134" r="5" fill="#1a7a3f"/>
+      <text x="328" y="130" font-family="DM Sans" font-size="11" fill="#3d3a30">B</text>
+      <path d="M 253 172 Q 285 155 313 142" stroke="#1a7a3f" stroke-width="1.3" fill="none" stroke-dasharray="4,3" marker-end="url(#arr3)"/>
+      <text x="270" y="148" font-family="DM Mono" font-size="10" fill="#1a7a3f">Movement (P↑)</text>
+      <!-- Grid lines for A -->
+      <line x1="60" y1="180" x2="245" y2="180" stroke="#8a8070" stroke-width="1" stroke-dasharray="3,3"/>
+      <line x1="245" y1="180" x2="245" y2="320" stroke="#8a8070" stroke-width="1" stroke-dasharray="3,3"/>
+      <text x="46" y="184" font-family="DM Sans" font-size="11" fill="#8a8070">P₁</text>
+      <text x="241" y="334" font-family="DM Sans" font-size="11" fill="#8a8070">Q₁</text>
+      <line x1="60" y1="134" x2="320" y2="134" stroke="#1a7a3f" stroke-width="1" stroke-dasharray="3,3"/>
+      <line x1="320" y1="134" x2="320" y2="320" stroke="#1a7a3f" stroke-width="1" stroke-dasharray="3,3"/>
+      <text x="46" y="138" font-family="DM Sans" font-size="11" fill="#1a7a3f">P₂</text>
+      <text x="316" y="334" font-family="DM Sans" font-size="11" fill="#1a7a3f">Q₂</text>
+      <text x="44" y="335" font-family="DM Sans" font-size="12" fill="#3d3a30">O</text>
+    </svg>
+    <div class="d-explain">
+      <strong>Movement along S₁ (A→B):</strong> Price rises from P₁ to P₂ → quantity supplied extends from Q₁ to Q₂ (extension of supply).
+      <ul>
+        <li><strong>S₂ (rightward shift):</strong> More supplied at every price — caused by: new technology, fall in input costs, subsidy received, improved weather</li>
+        <li><strong>S₀ (leftward shift):</strong> Less supplied at every price — caused by: rise in costs, new indirect tax, natural disaster</li>
+      </ul>
+      <div class="exam-tip">The supply curve shifts LEFT when a tax is imposed (tax is a cost to firms). It shifts RIGHT when a subsidy is given. These are the two most commonly tested supply shifts.</div>
+    </div>
+  </div>
+</div>
+
+<!-- DIAGRAM 4: MARKET EQUILIBRIUM -->
+<div class="diagram-card">
+  <div class="d-header"><span class="d-num">1.4</span><span class="d-title">Market Equilibrium, Excess Demand & Excess Supply</span></div>
+  <div class="d-body">
+    <svg viewBox="0 0 500 380" xmlns="http://www.w3.org/2000/svg">
+      <defs><marker id="arr4" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#3d3a30"/></marker>
+      <marker id="arr4r" markerWidth="8" markerHeight="8" refX="2" refY="3" orient="auto"><path d="M8,0 L8,6 L0,3 z" fill="#b51b1b"/></marker></defs>
+      <line x1="60" y1="320" x2="450" y2="320" stroke="#3d3a30" stroke-width="1.8" marker-end="url(#arr4)"/>
+      <line x1="60" y1="320" x2="60" y2="30" stroke="#3d3a30" stroke-width="1.8" marker-end="url(#arr4)"/>
+      <text x="460" y="324" font-family="DM Sans" font-size="13" fill="#3d3a30">Q</text>
+      <text x="48" y="22" font-family="DM Sans" font-size="13" fill="#3d3a30">P</text>
+      <!-- Demand curve -->
+      <line x1="90" y1="60" x2="400" y2="300" stroke="#1b5cb5" stroke-width="2.5"/>
+      <text x="405" y="298" font-family="DM Sans" font-size="13" fill="#1b5cb5" font-weight="600">D</text>
+      <!-- Supply curve -->
+      <line x1="90" y1="300" x2="400" y2="60" stroke="#b51b1b" stroke-width="2.5"/>
+      <text x="405" y="58" font-family="DM Sans" font-size="13" fill="#b51b1b" font-weight="600">S</text>
+      <!-- Equilibrium point -->
+      <circle cx="245" cy="180" r="7" fill="#1a7a3f"/>
+      <text x="254" y="175" font-family="DM Sans" font-size="12" fill="#1a7a3f" font-weight="600">E (equilibrium)</text>
+      <!-- Equilibrium lines -->
+      <line x1="60" y1="180" x2="245" y2="180" stroke="#1a7a3f" stroke-width="1.3" stroke-dasharray="5,3"/>
+      <line x1="245" y1="180" x2="245" y2="320" stroke="#1a7a3f" stroke-width="1.3" stroke-dasharray="5,3"/>
+      <text x="42" y="184" font-family="DM Sans" font-size="12" fill="#1a7a3f" font-weight="600">P*</text>
+      <text x="239" y="336" font-family="DM Sans" font-size="12" fill="#1a7a3f" font-weight="600">Q*</text>
+      <!-- Excess demand (price below equilibrium) -->
+      <line x1="60" y1="248" x2="400" y2="248" stroke="#8a8070" stroke-width="1" stroke-dasharray="3,3"/>
+      <text x="42" y="252" font-family="DM Sans" font-size="11" fill="#8a8070">P₁</text>
+      <!-- Qd at P1 -->
+      <circle cx="330" cy="248" r="4" fill="#1b5cb5"/>
+      <!-- Qs at P1 -->
+      <circle cx="160" cy="248" r="4" fill="#b51b1b"/>
+      <!-- Excess demand bracket -->
+      <line x1="160" y1="270" x2="330" y2="270" stroke="#1b5cb5" stroke-width="1.5"/>
+      <line x1="160" y1="263" x2="160" y2="277" stroke="#1b5cb5" stroke-width="1.5"/>
+      <line x1="330" y1="263" x2="330" y2="277" stroke="#1b5cb5" stroke-width="1.5"/>
+      <text x="200" y="287" font-family="DM Mono" font-size="10" fill="#1b5cb5">Excess demand (shortage)</text>
+      <!-- Upward pressure arrow -->
+      <path d="M 60 248 L 60 190" stroke="#b5451b" stroke-width="2" marker-end="url(#arr4)"/>
+      <text x="14" y="220" font-family="DM Mono" font-size="9" fill="#b5451b" transform="rotate(-90,14,220)">P↑</text>
+      <text x="44" y="335" font-family="DM Sans" font-size="12" fill="#3d3a30">O</text>
+    </svg>
+    <div class="d-explain">
+      <strong>Equilibrium (E):</strong> Q demanded = Q supplied. No tendency for price to change. Market clears.
+      <ul>
+        <li><strong>P₁ below P*:</strong> Excess demand (shortage) — Qd &gt; Qs. Buyers compete → price rises back toward P*</li>
+        <li><strong>If price above P*:</strong> Excess supply (surplus) — Qs &gt; Qd. Firms cut price → price falls back toward P*</li>
+        <li><strong>Market forces</strong> automatically restore equilibrium</li>
+      </ul>
+      <div class="exam-tip">Always label P* and Q* (not just P and Q). The asterisk denotes the equilibrium value. Show the adjustment mechanism — excess demand/supply causes price to move back toward equilibrium.</div>
+    </div>
+  </div>
+</div>
+
+</div><!-- end grid -->
+
+<div class="section-label">1.3.4 — Price Determination & Surpluses</div>
+<div class="diagram-grid">
+
+<!-- DIAGRAM 5: CONSUMER & PRODUCER SURPLUS -->
+<div class="diagram-card">
+  <div class="d-header"><span class="d-num">1.5</span><span class="d-title">Consumer & Producer Surplus</span></div>
+  <div class="d-body">
+    <svg viewBox="0 0 500 380" xmlns="http://www.w3.org/2000/svg">
+      <defs><marker id="arr5" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#3d3a30"/></marker></defs>
+      <line x1="60" y1="320" x2="450" y2="320" stroke="#3d3a30" stroke-width="1.8" marker-end="url(#arr5)"/>
+      <line x1="60" y1="320" x2="60" y2="30" stroke="#3d3a30" stroke-width="1.8" marker-end="url(#arr5)"/>
+      <text x="460" y="324" font-family="DM Sans" font-size="13" fill="#3d3a30">Q</text>
+      <text x="48" y="22" font-family="DM Sans" font-size="13" fill="#3d3a30">P</text>
+      <!-- Demand curve -->
+      <line x1="80" y1="55" x2="400" y2="305" stroke="#1b5cb5" stroke-width="2.5"/>
+      <text x="405" y="303" font-family="DM Sans" font-size="13" fill="#1b5cb5" font-weight="600">D</text>
+      <!-- Supply curve -->
+      <line x1="80" y1="305" x2="400" y2="55" stroke="#b51b1b" stroke-width="2.5"/>
+      <text x="405" y="53" font-family="DM Sans" font-size="13" fill="#b51b1b" font-weight="600">S</text>
+      <!-- Equilibrium at (240, 180) -->
+      <circle cx="240" cy="180" r="6" fill="#1a7a3f"/>
+      <line x1="60" y1="180" x2="240" y2="180" stroke="#1a7a3f" stroke-width="1.5" stroke-dasharray="5,3"/>
+      <line x1="240" y1="180" x2="240" y2="320" stroke="#1a7a3f" stroke-width="1.5" stroke-dasharray="5,3"/>
+      <text x="42" y="184" font-family="DM Sans" font-size="12" fill="#1a7a3f" font-weight="600">P*</text>
+      <text x="236" y="336" font-family="DM Sans" font-size="12" fill="#1a7a3f" font-weight="600">Q*</text>
+      <!-- Consumer surplus (triangle above P*, below D) -->
+      <polygon points="60,55 240,180 60,180" fill="rgba(27,92,181,0.18)" stroke="none"/>
+      <text x="85" y="145" font-family="DM Sans" font-size="12" fill="#1b5cb5" font-weight="600">Consumer</text>
+      <text x="88" y="160" font-family="DM Sans" font-size="12" fill="#1b5cb5" font-weight="600">Surplus</text>
+      <!-- Producer surplus (triangle below P*, above S) -->
+      <polygon points="60,305 240,180 60,180" fill="rgba(181,27,27,0.15)" stroke="none"/>
+      <text x="75" y="240" font-family="DM Sans" font-size="12" fill="#b51b1b" font-weight="600">Producer</text>
+      <text x="80" y="256" font-family="DM Sans" font-size="12" fill="#b51b1b" font-weight="600">Surplus</text>
+      <!-- Arrow labels -->
+      <text x="44" y="335" font-family="DM Sans" font-size="12" fill="#3d3a30">O</text>
+    </svg>
+    <div class="d-explain">
+      <strong style="color:#1b5cb5">Consumer Surplus (blue triangle):</strong> The difference between what consumers are willing to pay (demand curve) and what they actually pay (P*). Area below D, above P*.
+      <br><br>
+      <strong style="color:#b51b1b">Producer Surplus (red triangle):</strong> The difference between the price producers receive (P*) and the minimum they would accept (supply curve). Area above S, below P*.
+      <br><br>
+      <strong>Total welfare = CS + PS.</strong> Free market equilibrium maximises total welfare. Any price control that reduces output below Q* creates a deadweight welfare loss.
+      <div class="exam-tip">Taxes, subsidies, and price controls all change the sizes of CS and PS. A tax shifts S left → P rises → CS falls → PS may also fall → deadweight loss triangle appears.</div>
+    </div>
+  </div>
+</div>
+
+<!-- DIAGRAM 6: SPECIFIC TAX INCIDENCE -->
+<div class="diagram-card">
+  <div class="d-header"><span class="d-num">1.6</span><span class="d-title">Specific Tax Incidence</span></div>
+  <div class="d-body">
+    <svg viewBox="0 0 500 380" xmlns="http://www.w3.org/2000/svg">
+      <defs><marker id="arr6" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#3d3a30"/></marker></defs>
+      <line x1="60" y1="320" x2="450" y2="320" stroke="#3d3a30" stroke-width="1.8" marker-end="url(#arr6)"/>
+      <line x1="60" y1="320" x2="60" y2="30" stroke="#3d3a30" stroke-width="1.8" marker-end="url(#arr6)"/>
+      <text x="460" y="324" font-family="DM Sans" font-size="13" fill="#3d3a30">Q</text>
+      <text x="48" y="22" font-family="DM Sans" font-size="13" fill="#3d3a30">P</text>
+      <!-- Demand curve (inelastic - steep) -->
+      <line x1="120" y1="50" x2="310" y2="305" stroke="#1b5cb5" stroke-width="2.5"/>
+      <text x="315" y="303" font-family="DM Sans" font-size="13" fill="#1b5cb5" font-weight="600">D</text>
+      <!-- S1 original supply -->
+      <line x1="80" y1="290" x2="400" y2="65" stroke="#b51b1b" stroke-width="2"/>
+      <text x="404" y="62" font-family="DM Sans" font-size="13" fill="#b51b1b">S₁</text>
+      <!-- S2 = S1 shifted up by tax (parallel shift) -->
+      <line x1="80" y1="218" x2="370" y2="30" stroke="#b51b1b" stroke-width="2.5" stroke-dasharray="7,4"/>
+      <text x="372" y="27" font-family="DM Sans" font-size="13" fill="#b51b1b" font-weight="600">S₂ (S₁ + tax)</text>
+      <!-- Tax size vertical arrow between S1 and S2 -->
+      <line x1="188" y1="195" x2="188" y2="250" stroke="#b5841b" stroke-width="1.5" marker-end="url(#arr6)"/>
+      <line x1="188" y1="250" x2="188" y2="195" stroke="#b5841b" stroke-width="1.5" marker-end="url(#arr6)"/>
+      <text x="193" y="228" font-family="DM Mono" font-size="10" fill="#b5841b">Tax per unit</text>
+      <!-- Original equilibrium E1 -->
+      <!-- D: y = 50 + (305-50)/(310-120) * (x-120) = 50 + 1.342*(x-120) -->
+      <!-- At x=225: y = 50 + 1.342*105 = 50+140.9 = 191 -->
+      <!-- S1: y = 290 - (290-65)/(400-80) * (x-80) = 290 - 0.703*(x-80) -->
+      <!-- At x=225: y = 290 - 0.703*145 = 290-102 = 188 -->
+      <!-- Equilibrium S1&D approximately at x=222, y=190 -->
+      <circle cx="222" cy="190" r="6" fill="#8a8070"/>
+      <line x1="60" y1="190" x2="222" y2="190" stroke="#8a8070" stroke-width="1.2" stroke-dasharray="5,3"/>
+      <line x1="222" y1="190" x2="222" y2="320" stroke="#8a8070" stroke-width="1.2" stroke-dasharray="5,3"/>
+      <text x="42" y="194" font-family="DM Sans" font-size="11" fill="#8a8070">P₁</text>
+      <text x="218" y="336" font-family="DM Sans" font-size="11" fill="#8a8070">Q₁</text>
+      <!-- New equilibrium E2 (S2 and D) -->
+      <!-- S2 is S1 shifted up by ~55px: y = 235 - 0.703*(x-80) -->
+      <!-- At x=185: D gives y=50+1.342*65=137; S2 gives y=235-0.703*105=161 -->
+      <!-- At x=170: D gives 50+1.342*50=117; S2=235-63.3=171.7 -->
+      <!-- At x=190: D=50+1.342*70=144; S2=235-77.3=157.7 ... Getting closer -->
+      <!-- More precisely: D=S2 → 50+1.342(x-120) = 235-0.703(x-80) → 1.342x-160.8+50 = 235-0.703x+56.24 -->
+      <!-- 2.045x = 235+56.24+160.8-50 = 402 → x = 196.6, y_D = 50+1.342*76.6=152.8 -->
+      <circle cx="197" cy="152" r="6" fill="#b5451b"/>
+      <line x1="60" y1="152" x2="197" y2="152" stroke="#b5451b" stroke-width="1.2" stroke-dasharray="5,3"/>
+      <line x1="197" y1="152" x2="197" y2="320" stroke="#b5451b" stroke-width="1.2" stroke-dasharray="5,3"/>
+      <text x="42" y="156" font-family="DM Sans" font-size="11" fill="#b5451b">P₂</text>
+      <text x="193" y="336" font-family="DM Sans" font-size="11" fill="#b5451b">Q₂</text>
+      <!-- Producer net price (P2 - tax) -->
+      <line x1="60" y1="207" x2="197" y2="207" stroke="#1a7a3f" stroke-width="1.2" stroke-dasharray="3,3"/>
+      <text x="42" y="211" font-family="DM Sans" font-size="10" fill="#1a7a3f">P₂−t</text>
+      <!-- Tax revenue rectangle -->
+      <rect x="60" y="152" width="137" height="55" fill="rgba(181,132,27,0.15)" stroke="#b5841b" stroke-width="1.2"/>
+      <text x="90" y="182" font-family="DM Mono" font-size="10" fill="#b5841b">Tax revenue</text>
+      <!-- Consumer burden vs producer burden arrows -->
+      <text x="205" y="142" font-family="DM Mono" font-size="9" fill="#b5451b">Consumer bears</text>
+      <text x="205" y="152" font-family="DM Mono" font-size="9" fill="#b5451b">(P₂−P₁)</text>
+      <text x="205" y="215" font-family="DM Mono" font-size="9" fill="#1a7a3f">Producer bears</text>
+      <text x="205" y="225" font-family="DM Mono" font-size="9" fill="#1a7a3f">(P₁−(P₂−t))</text>
+      <text x="44" y="335" font-family="DM Sans" font-size="12" fill="#3d3a30">O</text>
+    </svg>
+    <div class="d-explain">
+      <strong>Specific tax:</strong> Fixed amount per unit (e.g., £1/litre). Shifts S₁ left to S₂ by the tax amount — a <em>parallel</em> shift upward.
+      <ul>
+        <li>Price rises from P₁ to P₂ — consumers pay more</li>
+        <li>Net price received by producers falls to P₂ − tax — producers get less</li>
+        <li><strong>Tax incidence:</strong> Steeper D (inelastic demand) → consumers bear more of the tax burden</li>
+        <li><strong>Tax revenue</strong> = tax × Q₂ (the shaded rectangle)</li>
+        <li>Output falls from Q₁ to Q₂ → deadweight welfare loss triangle</li>
+      </ul>
+      <div class="exam-tip">The more inelastic the demand, the more tax falls on consumers. Governments tax tobacco and fuel (inelastic demand) because it raises large revenue with little output reduction.</div>
+    </div>
+  </div>
+</div>
+
+<!-- DIAGRAM 7: MAX PRICE -->
+<div class="diagram-card">
+  <div class="d-header"><span class="d-num">1.7</span><span class="d-title">Maximum Price (Price Ceiling)</span></div>
+  <div class="d-body">
+    <svg viewBox="0 0 500 380" xmlns="http://www.w3.org/2000/svg">
+      <defs><marker id="arr7" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#3d3a30"/></marker></defs>
+      <line x1="60" y1="320" x2="450" y2="320" stroke="#3d3a30" stroke-width="1.8" marker-end="url(#arr7)"/>
+      <line x1="60" y1="320" x2="60" y2="30" stroke="#3d3a30" stroke-width="1.8" marker-end="url(#arr7)"/>
+      <text x="460" y="324" font-family="DM Sans" font-size="13" fill="#3d3a30">Q</text>
+      <text x="48" y="22" font-family="DM Sans" font-size="13" fill="#3d3a30">P</text>
+      <line x1="90" y1="60" x2="400" y2="300" stroke="#1b5cb5" stroke-width="2.5"/>
+      <text x="405" y="298" font-family="DM Sans" font-size="13" fill="#1b5cb5" font-weight="600">D</text>
+      <line x1="90" y1="300" x2="400" y2="60" stroke="#b51b1b" stroke-width="2.5"/>
+      <text x="405" y="58" font-family="DM Sans" font-size="13" fill="#b51b1b" font-weight="600">S</text>
+      <!-- Equilibrium -->
+      <circle cx="245" cy="180" r="5" fill="#8a8070"/>
+      <line x1="60" y1="180" x2="245" y2="180" stroke="#8a8070" stroke-width="1.2" stroke-dasharray="4,3"/>
+      <line x1="245" y1="180" x2="245" y2="320" stroke="#8a8070" stroke-width="1.2" stroke-dasharray="4,3"/>
+      <text x="42" y="184" font-family="DM Sans" font-size="11" fill="#8a8070">P*</text>
+      <!-- Max price line (BELOW equilibrium) -->
+      <line x1="60" y1="240" x2="440" y2="240" stroke="#b5451b" stroke-width="2.5" stroke-dasharray="10,5"/>
+      <text x="420" y="256" font-family="DM Mono" font-size="11" fill="#b5451b" font-weight="700">P_max</text>
+      <text x="405" y="244" font-family="DM Sans" font-size="11" fill="#b5451b">(ceiling)</text>
+      <!-- Qs at Pmax (supply curve) -->
+      <!-- S: from (90,300) to (400,60), at y=240: x = 90 + (300-240)/(300-60) * (400-90) = 90 + 60/240*310 = 90+77.5 = 167.5 -->
+      <circle cx="168" cy="240" r="5" fill="#b51b1b"/>
+      <line x1="168" y1="240" x2="168" y2="320" stroke="#b51b1b" stroke-width="1.2" stroke-dasharray="4,3"/>
+      <text x="158" y="336" font-family="DM Sans" font-size="11" fill="#b51b1b">Qs</text>
+      <!-- Qd at Pmax (demand curve) -->
+      <!-- D: from (90,60) to (400,300), at y=240: x = 90 + (240-60)/(300-60) * (400-90) = 90+180/240*310 = 90+232.5 = 322.5 -->
+      <circle cx="322" cy="240" r="5" fill="#1b5cb5"/>
+      <line x1="322" y1="240" x2="322" y2="320" stroke="#1b5cb5" stroke-width="1.2" stroke-dasharray="4,3"/>
+      <text x="316" y="336" font-family="DM Sans" font-size="11" fill="#1b5cb5">Qd</text>
+      <!-- Excess demand bracket -->
+      <line x1="168" y1="268" x2="322" y2="268" stroke="#7b1bb5" stroke-width="1.8"/>
+      <line x1="168" y1="262" x2="168" y2="274" stroke="#7b1bb5" stroke-width="1.8"/>
+      <line x1="322" y1="262" x2="322" y2="274" stroke="#7b1bb5" stroke-width="1.8"/>
+      <text x="185" y="284" font-family="DM Mono" font-size="11" fill="#7b1bb5" font-weight="600">SHORTAGE (Qd &gt; Qs)</text>
+      <text x="44" y="335" font-family="DM Sans" font-size="12" fill="#3d3a30">O</text>
+    </svg>
+    <div class="d-explain">
+      <strong>Maximum price:</strong> A legal price ceiling set <em>below</em> the free market equilibrium P*. Purpose: make goods affordable (e.g. rent control, food price caps).
+      <ul>
+        <li>At P_max: Qd &gt; Qs → persistent <strong>shortage</strong></li>
+        <li>Suppliers reduce output (less profitable at lower price)</li>
+        <li>Consumers demand more at the lower price</li>
+        <li><strong>Consequences:</strong> queuing, black markets, deteriorating quality</li>
+        <li>If set above P*, it has no effect (market already below ceiling)</li>
+      </ul>
+      <div class="exam-tip">A maximum price MUST be set below equilibrium to be effective. A ceiling above equilibrium does nothing — the market continues at P*. Draw P* clearly above the ceiling line.</div>
+    </div>
+  </div>
+</div>
+
+<!-- DIAGRAM 8: MIN PRICE -->
+<div class="diagram-card">
+  <div class="d-header"><span class="d-num">1.8</span><span class="d-title">Minimum Price (Price Floor)</span></div>
+  <div class="d-body">
+    <svg viewBox="0 0 500 380" xmlns="http://www.w3.org/2000/svg">
+      <defs><marker id="arr8" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#3d3a30"/></marker></defs>
+      <line x1="60" y1="320" x2="450" y2="320" stroke="#3d3a30" stroke-width="1.8" marker-end="url(#arr8)"/>
+      <line x1="60" y1="320" x2="60" y2="30" stroke="#3d3a30" stroke-width="1.8" marker-end="url(#arr8)"/>
+      <text x="460" y="324" font-family="DM Sans" font-size="13" fill="#3d3a30">Q</text>
+      <text x="48" y="22" font-family="DM Sans" font-size="13" fill="#3d3a30">P</text>
+      <line x1="90" y1="60" x2="400" y2="300" stroke="#1b5cb5" stroke-width="2.5"/>
+      <text x="405" y="298" font-family="DM Sans" font-size="13" fill="#1b5cb5" font-weight="600">D</text>
+      <line x1="90" y1="300" x2="400" y2="60" stroke="#b51b1b" stroke-width="2.5"/>
+      <text x="405" y="58" font-family="DM Sans" font-size="13" fill="#b51b1b" font-weight="600">S</text>
+      <!-- Equilibrium -->
+      <circle cx="245" cy="180" r="5" fill="#8a8070"/>
+      <line x1="60" y1="180" x2="245" y2="180" stroke="#8a8070" stroke-width="1.2" stroke-dasharray="4,3"/>
+      <text x="42" y="184" font-family="DM Sans" font-size="11" fill="#8a8070">P*</text>
+      <!-- Min price line (ABOVE equilibrium) -->
+      <line x1="60" y1="120" x2="440" y2="120" stroke="#1a7a3f" stroke-width="2.5" stroke-dasharray="10,5"/>
+      <text x="408" y="115" font-family="DM Mono" font-size="11" fill="#1a7a3f" font-weight="700">P_min</text>
+      <text x="412" y="128" font-family="DM Sans" font-size="11" fill="#1a7a3f">(floor)</text>
+      <!-- Qd at Pmin -->
+      <!-- D at y=120: x = 90 + (120-60)/(300-60) * (400-90) = 90 + 60/240*310 = 90+77.5 = 167.5 -->
+      <circle cx="168" cy="120" r="5" fill="#1b5cb5"/>
+      <line x1="168" y1="120" x2="168" y2="320" stroke="#1b5cb5" stroke-width="1.2" stroke-dasharray="4,3"/>
+      <text x="160" y="336" font-family="DM Sans" font-size="11" fill="#1b5cb5">Qd</text>
+      <!-- Qs at Pmin -->
+      <!-- S at y=120: x = 90 + (300-120)/(300-60) * (400-90) = 90 + 180/240*310 = 90+232.5 = 322.5 -->
+      <circle cx="322" cy="120" r="5" fill="#b51b1b"/>
+      <line x1="322" y1="120" x2="322" y2="320" stroke="#b51b1b" stroke-width="1.2" stroke-dasharray="4,3"/>
+      <text x="318" y="336" font-family="DM Sans" font-size="11" fill="#b51b1b">Qs</text>
+      <!-- Surplus bracket -->
+      <line x1="168" y1="96" x2="322" y2="96" stroke="#7b1bb5" stroke-width="1.8"/>
+      <line x1="168" y1="90" x2="168" y2="102" stroke="#7b1bb5" stroke-width="1.8"/>
+      <line x1="322" y1="90" x2="322" y2="102" stroke="#7b1bb5" stroke-width="1.8"/>
+      <text x="185" y="86" font-family="DM Mono" font-size="11" fill="#7b1bb5" font-weight="600">SURPLUS (Qs &gt; Qd)</text>
+      <text x="44" y="335" font-family="DM Sans" font-size="12" fill="#3d3a30">O</text>
+    </svg>
+    <div class="d-explain">
+      <strong>Minimum price:</strong> A legal price floor set <em>above</em> the free market equilibrium P*. Examples: minimum wage, minimum alcohol unit price, EU agricultural price supports.
+      <ul>
+        <li>At P_min: Qs &gt; Qd → persistent <strong>surplus</strong></li>
+        <li>Consumers buy less (price is now higher)</li>
+        <li>Producers supply more (higher price is attractive)</li>
+        <li><strong>Consequences:</strong> government must buy surplus, storage costs, waste</li>
+        <li>Minimum wage: labour surplus = unemployment (more workers want jobs than firms want to hire)</li>
+      </ul>
+      <div class="exam-tip">A minimum price MUST be set above equilibrium to be effective. If below P*, it has no effect. Draw P* clearly below the floor line. Note the asymmetry with maximum price — floor creates surplus, ceiling creates shortage.</div>
+    </div>
+  </div>
+</div>
+
+</div><!-- end grid -->
+
+<div class="section-label">1.3.5 — Market Failure & Externalities</div>
+<div class="diagram-grid">
+
+<!-- DIAGRAM 9: NEGATIVE EXTERNALITY OF PRODUCTION -->
+<div class="diagram-card">
+  <div class="d-header"><span class="d-num">1.9</span><span class="d-title">Negative Externality of Production</span></div>
+  <div class="d-body">
+    <svg viewBox="0 0 500 380" xmlns="http://www.w3.org/2000/svg">
+      <defs><marker id="arr9" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#3d3a30"/></marker></defs>
+      <line x1="60" y1="320" x2="450" y2="320" stroke="#3d3a30" stroke-width="1.8" marker-end="url(#arr9)"/>
+      <line x1="60" y1="320" x2="60" y2="30" stroke="#3d3a30" stroke-width="1.8" marker-end="url(#arr9)"/>
+      <text x="460" y="324" font-family="DM Sans" font-size="13" fill="#3d3a30">Q</text>
+      <text x="48" y="22" font-family="DM Sans" font-size="13" fill="#3d3a30">P, Cost/Benefit</text>
+      <!-- Demand = MSB = MPB -->
+      <line x1="90" y1="60" x2="400" y2="300" stroke="#1b5cb5" stroke-width="2.5"/>
+      <text x="405" y="298" font-family="DM Sans" font-size="12" fill="#1b5cb5" font-weight="600">D = MPB = MSB</text>
+      <!-- MPC = Supply curve -->
+      <line x1="90" y1="290" x2="380" y2="70" stroke="#b51b1b" stroke-width="2.5"/>
+      <text x="385" y="67" font-family="DM Sans" font-size="12" fill="#b51b1b" font-weight="600">MPC (S)</text>
+      <!-- MSC = MPC + external cost (shifted left/up) -->
+      <line x1="90" y1="228" x2="340" y2="70" stroke="#7b1bb5" stroke-width="2.5"/>
+      <text x="344" y="67" font-family="DM Sans" font-size="12" fill="#7b1bb5" font-weight="600">MSC</text>
+      <!-- External cost bracket between MPC and MSC -->
+      <line x1="200" y1="178" x2="200" y2="232" stroke="#b5841b" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <text x="205" y="210" font-family="DM Mono" font-size="10" fill="#b5841b">Ext. cost</text>
+      <!-- Market equilibrium (MPC = MPB) -->
+      <!-- MPC: y = 290 - (290-70)/(380-90)*(x-90) = 290 - 0.759*(x-90) -->
+      <!-- D: y = 60 + (300-60)/(400-90)*(x-90) = 60 + 0.774*(x-90) -->
+      <!-- Equal: 290-0.759(x-90) = 60+0.774(x-90) → 230 = 1.533(x-90) → x-90 = 150 → x=240 → y=290-0.759*150=290-113.9=176 -->
+      <circle cx="240" cy="176" r="6" fill="#b51b1b"/>
+      <line x1="60" y1="176" x2="240" y2="176" stroke="#b51b1b" stroke-width="1.3" stroke-dasharray="5,3"/>
+      <line x1="240" y1="176" x2="240" y2="320" stroke="#b51b1b" stroke-width="1.3" stroke-dasharray="5,3"/>
+      <text x="40" y="180" font-family="DM Sans" font-size="11" fill="#b51b1b">Pm</text>
+      <text x="235" y="336" font-family="DM Sans" font-size="11" fill="#b51b1b">Qm</text>
+      <!-- Social optimum (MSC = MSB) -->
+      <!-- MSC: y = 228 - (228-70)/(340-90)*(x-90) = 228 - 0.632*(x-90) -->
+      <!-- D at social optimum: 228 - 0.632(x-90) = 60 + 0.774(x-90) → 168 = 1.406(x-90) → x-90=119.5 → x=209.5 → y=60+0.774*119.5=152.5 -->
+      <circle cx="210" cy="152" r="6" fill="#1a7a3f"/>
+      <line x1="60" y1="152" x2="210" y2="152" stroke="#1a7a3f" stroke-width="1.3" stroke-dasharray="5,3"/>
+      <line x1="210" y1="152" x2="210" y2="320" stroke="#1a7a3f" stroke-width="1.3" stroke-dasharray="5,3"/>
+      <text x="40" y="156" font-family="DM Sans" font-size="11" fill="#1a7a3f">P*</text>
+      <text x="205" y="336" font-family="DM Sans" font-size="11" fill="#1a7a3f">Q*</text>
+      <!-- Welfare loss triangle -->
+      <polygon points="210,152 240,176 210,176" fill="rgba(255,100,0,0.25)" stroke="#b5451b" stroke-width="1.2"/>
+      <text x="215" y="173" font-family="DM Mono" font-size="9" fill="#b5451b">WL</text>
+      <!-- Over-production arrow -->
+      <line x1="210" y1="300" x2="240" y2="300" stroke="#b5451b" stroke-width="1.5" marker-end="url(#arr9)"/>
+      <text x="205" y="312" font-family="DM Mono" font-size="9" fill="#b5451b">Over-production</text>
+      <text x="44" y="335" font-family="DM Sans" font-size="12" fill="#3d3a30">O</text>
+    </svg>
+    <div class="d-explain">
+      <strong>Negative externality of production:</strong> External costs imposed on third parties (e.g., pollution from a factory). MSC &gt; MPC at every output level.
+      <ul>
+        <li><strong>Market produces Qm</strong> (where MPC = MPB) — ignores external costs</li>
+        <li><strong>Social optimum is Q*</strong> (where MSC = MSB) — lower output</li>
+        <li>Market <strong>over-produces</strong> relative to socially optimal level</li>
+        <li><strong>Welfare loss (WL) triangle:</strong> area between MSC and MPB from Q* to Qm</li>
+        <li>Solution: Pigouvian tax = external cost → shifts MPC up to MSC → market produces Q*</li>
+      </ul>
+      <div class="exam-tip">Label ALL four curves: D=MPB=MSB, MPC (S), MSC. Label Qm and Q*. Shade the welfare loss triangle and label it WL. The external cost is the vertical gap between MPC and MSC.</div>
+    </div>
+  </div>
+</div>
+
+<!-- DIAGRAM 10: POSITIVE EXTERNALITY OF CONSUMPTION -->
+<div class="diagram-card">
+  <div class="d-header"><span class="d-num">1.10</span><span class="d-title">Positive Externality of Consumption</span></div>
+  <div class="d-body">
+    <svg viewBox="0 0 500 380" xmlns="http://www.w3.org/2000/svg">
+      <defs><marker id="arr10" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#3d3a30"/></marker></defs>
+      <line x1="60" y1="320" x2="450" y2="320" stroke="#3d3a30" stroke-width="1.8" marker-end="url(#arr10)"/>
+      <line x1="60" y1="320" x2="60" y2="30" stroke="#3d3a30" stroke-width="1.8" marker-end="url(#arr10)"/>
+      <text x="460" y="324" font-family="DM Sans" font-size="13" fill="#3d3a30">Q</text>
+      <text x="48" y="22" font-family="DM Sans" font-size="13" fill="#3d3a30">P, Cost/Benefit</text>
+      <!-- S = MPC = MSC -->
+      <line x1="90" y1="290" x2="390" y2="60" stroke="#b51b1b" stroke-width="2.5"/>
+      <text x="394" y="57" font-family="DM Sans" font-size="12" fill="#b51b1b" font-weight="600">S = MPC = MSC</text>
+      <!-- MPB = market demand -->
+      <line x1="90" y1="60" x2="390" y2="290" stroke="#1b5cb5" stroke-width="2.5"/>
+      <text x="394" y="288" font-family="DM Sans" font-size="12" fill="#1b5cb5" font-weight="600">MPB (D)</text>
+      <!-- MSB = MPB + external benefit (higher, shifted right) -->
+      <line x1="150" y1="60" x2="430" y2="270" stroke="#1a7a3f" stroke-width="2.5"/>
+      <text x="432" y="268" font-family="DM Sans" font-size="12" fill="#1a7a3f" font-weight="600">MSB</text>
+      <!-- External benefit bracket -->
+      <line x1="310" y1="175" x2="310" y2="220" stroke="#b5841b" stroke-width="1.5" stroke-dasharray="4,3"/>
+      <text x="314" y="202" font-family="DM Mono" font-size="10" fill="#b5841b">Ext. benefit</text>
+      <!-- Market equilibrium (MPC=MPB) at approx (240,175) -->
+      <!-- S: from (90,290) to (390,60), slope = (60-290)/(390-90) = -230/300 = -0.767 -->
+      <!-- y = 290 - 0.767*(x-90) -->
+      <!-- D(MPB): from (90,60) to (390,290), slope = (290-60)/(390-90) = 230/300 = 0.767 -->
+      <!-- y = 60 + 0.767*(x-90) -->
+      <!-- Equal: 290-0.767(x-90) = 60+0.767(x-90) → 230 = 1.534(x-90) → x-90=150 → x=240, y=60+0.767*150=175 -->
+      <circle cx="240" cy="175" r="6" fill="#b51b1b"/>
+      <line x1="60" y1="175" x2="240" y2="175" stroke="#b51b1b" stroke-width="1.3" stroke-dasharray="5,3"/>
+      <line x1="240" y1="175" x2="240" y2="320" stroke="#b51b1b" stroke-width="1.3" stroke-dasharray="5,3"/>
+      <text x="40" y="179" font-family="DM Sans" font-size="11" fill="#b51b1b">Pm</text>
+      <text x="236" y="336" font-family="DM Sans" font-size="11" fill="#b51b1b">Qm</text>
+      <!-- Social optimum (MSC=MSB) -->
+      <!-- MSB: from (150,60) to (430,270), slope = (270-60)/(430-150) = 210/280 = 0.75 -->
+      <!-- y = 60 + 0.75*(x-150) -->
+      <!-- S: y = 290-0.767(x-90) = 290-0.767x+69 = 359-0.767x -->
+      <!-- Equal: 60+0.75(x-150) = 359-0.767x → 60+0.75x-112.5 = 359-0.767x → 1.517x = 411.5 → x=271.3, y=60+0.75*121.3=151 -->
+      <circle cx="271" cy="151" r="6" fill="#1a7a3f"/>
+      <line x1="60" y1="151" x2="271" y2="151" stroke="#1a7a3f" stroke-width="1.3" stroke-dasharray="5,3"/>
+      <line x1="271" y1="151" x2="271" y2="320" stroke="#1a7a3f" stroke-width="1.3" stroke-dasharray="5,3"/>
+      <text x="40" y="155" font-family="DM Sans" font-size="11" fill="#1a7a3f">P*</text>
+      <text x="267" y="336" font-family="DM Sans" font-size="11" fill="#1a7a3f">Q*</text>
+      <!-- Welfare loss triangle -->
+      <polygon points="240,175 271,151 271,175" fill="rgba(26,122,63,0.22)" stroke="#1a7a3f" stroke-width="1.2"/>
+      <text x="250" y="172" font-family="DM Mono" font-size="9" fill="#1a7a3f">WL</text>
+      <!-- Under-production arrow -->
+      <line x1="271" y1="300" x2="240" y2="300" stroke="#b5451b" stroke-width="1.5" marker-end="url(#arr10)"/>
+      <text x="240" y="312" font-family="DM Mono" font-size="9" fill="#b5451b">Under-production</text>
+      <text x="44" y="335" font-family="DM Sans" font-size="12" fill="#3d3a30">O</text>
+    </svg>
+    <div class="d-explain">
+      <strong>Positive externality of consumption:</strong> External benefits received by third parties (e.g., education — educated workers make everyone more productive). MSB &gt; MPB.
+      <ul>
+        <li><strong>Market produces Qm</strong> (where MPB = MSC) — ignores external benefits</li>
+        <li><strong>Social optimum is Q*</strong> (where MSB = MSC) — higher output</li>
+        <li>Market <strong>under-produces</strong> relative to social optimum</li>
+        <li><strong>Welfare loss triangle:</strong> between MSB and MPC from Qm to Q*</li>
+        <li>Solution: subsidy to consumer = external benefit → demand shifts to MSB → Q* achieved</li>
+      </ul>
+      <div class="exam-tip">Examples: Education (trained workers help other firms), vaccines (herd immunity protects others), healthcare (healthier workers are more productive). The subsidy required = the external benefit (vertical gap between MSB and MPB).</div>
+    </div>
+  </div>
+</div>
+
+</div><!-- end grid -->
+
+<div class="section-label">1.3.2 — Elasticities</div>
+<div class="diagram-grid">
+
+<!-- DIAGRAM 11: PED -->
+<div class="diagram-card wide">
+  <div class="d-header"><span class="d-num">1.11</span><span class="d-title">Price Elasticity of Demand — Elastic vs Inelastic & Total Revenue</span></div>
+  <div class="d-body">
+    <svg viewBox="0 0 980 360" xmlns="http://www.w3.org/2000/svg">
+      <defs><marker id="arr11" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#3d3a30"/></marker></defs>
+      <!-- ELASTIC panel -->
+      <text x="140" y="22" font-family="Cormorant Garamond" font-size="16" fill="#1b5cb5" font-weight="700" text-anchor="middle">Elastic Demand (|PED| &gt; 1)</text>
+      <line x1="35" y1="300" x2="270" y2="300" stroke="#3d3a30" stroke-width="1.5" marker-end="url(#arr11)"/>
+      <line x1="35" y1="300" x2="35" y2="30" stroke="#3d3a30" stroke-width="1.5" marker-end="url(#arr11)"/>
+      <text x="278" y="304" font-family="DM Sans" font-size="12" fill="#3d3a30">Q</text>
+      <text x="25" y="24" font-family="DM Sans" font-size="12" fill="#3d3a30">P</text>
+      <!-- Elastic demand curve (gentle slope) -->
+      <line x1="50" y1="80" x2="255" y2="220" stroke="#1b5cb5" stroke-width="3"/>
+      <text x="256" y="218" font-family="DM Sans" font-size="12" fill="#1b5cb5" font-weight="700">D (elastic)</text>
+      <!-- P1 and P2 -->
+      <line x1="35" y1="120" x2="255" y2="120" stroke="#8a8070" stroke-width="1" stroke-dasharray="3,3"/>
+      <line x1="35" y1="175" x2="255" y2="175" stroke="#8a8070" stroke-width="1" stroke-dasharray="3,3"/>
+      <!-- Q1 and Q2 from intersections -->
+      <!-- Elastic D: y = 80 + (220-80)/(255-50)*(x-50) = 80 + 0.683*(x-50) -->
+      <!-- At y=120: x = 50+(120-80)/0.683 = 50+58.6 = 108.6 ≈ 109 -->
+      <!-- At y=175: x = 50+(175-80)/0.683 = 50+139.1 = 189.1 ≈ 189 -->
+      <line x1="109" y1="120" x2="109" y2="300" stroke="#8a8070" stroke-width="1" stroke-dasharray="3,3"/>
+      <line x1="189" y1="175" x2="189" y2="300" stroke="#8a8070" stroke-width="1" stroke-dasharray="3,3"/>
+      <text x="25" y="124" font-family="DM Sans" font-size="11" fill="#3d3a30">P₁</text>
+      <text x="25" y="179" font-family="DM Sans" font-size="11" fill="#3d3a30">P₂</text>
+      <text x="103" y="314" font-family="DM Sans" font-size="11" fill="#3d3a30">Q₁</text>
+      <text x="183" y="314" font-family="DM Sans" font-size="11" fill="#3d3a30">Q₂</text>
+      <!-- TR1 rectangle -->
+      <rect x="35" y="120" width="74" height="180" fill="rgba(27,92,181,0.1)" stroke="#1b5cb5" stroke-width="1"/>
+      <!-- TR2 rectangle -->
+      <rect x="35" y="175" width="154" height="125" fill="rgba(26,122,63,0.12)" stroke="#1a7a3f" stroke-width="1"/>
+      <text x="55" y="220" font-family="DM Mono" font-size="10" fill="#1b5cb5">TR₁</text>
+      <text x="90" y="255" font-family="DM Mono" font-size="10" fill="#1a7a3f">TR₂ &gt; TR₁</text>
+      <text x="52" y="334" font-family="DM Mono" font-size="11" fill="#1a7a3f">P↓ → TR↑</text>
+
+      <!-- INELASTIC panel -->
+      <text x="630" y="22" font-family="Cormorant Garamond" font-size="16" fill="#b51b1b" font-weight="700" text-anchor="middle">Inelastic Demand (|PED| &lt; 1)</text>
+      <line x1="460" y1="300" x2="695" y2="300" stroke="#3d3a30" stroke-width="1.5" marker-end="url(#arr11)"/>
+      <line x1="460" y1="300" x2="460" y2="30" stroke="#3d3a30" stroke-width="1.5" marker-end="url(#arr11)"/>
+      <text x="703" y="304" font-family="DM Sans" font-size="12" fill="#3d3a30">Q</text>
+      <text x="450" y="24" font-family="DM Sans" font-size="12" fill="#3d3a30">P</text>
+      <!-- Inelastic demand curve (steep slope) -->
+      <line x1="520" y1="50" x2="565" y2="255" stroke="#b51b1b" stroke-width="3"/>
+      <text x="568" y="253" font-family="DM Sans" font-size="12" fill="#b51b1b" font-weight="700">D (inelastic)</text>
+      <!-- P1 and P2 -->
+      <line x1="460" y1="90" x2="695" y2="90" stroke="#8a8070" stroke-width="1" stroke-dasharray="3,3"/>
+      <line x1="460" y1="155" x2="695" y2="155" stroke="#8a8070" stroke-width="1" stroke-dasharray="3,3"/>
+      <!-- D_inelastic: y = 50 + (255-50)/(565-520)*(x-520) = 50 + 4.556*(x-520) -->
+      <!-- At y=90: x = 520+(90-50)/4.556 = 520+8.8 = 528.8 ≈ 529 -->
+      <!-- At y=155: x = 520+(155-50)/4.556 = 520+23 = 543 -->
+      <line x1="529" y1="90" x2="529" y2="300" stroke="#8a8070" stroke-width="1" stroke-dasharray="3,3"/>
+      <line x1="543" y1="155" x2="543" y2="300" stroke="#8a8070" stroke-width="1" stroke-dasharray="3,3"/>
+      <text x="448" y="94" font-family="DM Sans" font-size="11" fill="#3d3a30">P₁</text>
+      <text x="448" y="159" font-family="DM Sans" font-size="11" fill="#3d3a30">P₂</text>
+      <text x="523" y="314" font-family="DM Sans" font-size="11" fill="#3d3a30">Q₁</text>
+      <text x="537" y="314" font-family="DM Sans" font-size="11" fill="#3d3a30">Q₂</text>
+      <!-- TR1 (large rectangle) -->
+      <rect x="460" y="90" width="69" height="210" fill="rgba(181,27,27,0.12)" stroke="#b51b1b" stroke-width="1"/>
+      <!-- TR2 (smaller rectangle) -->
+      <rect x="460" y="155" width="83" height="145" fill="rgba(26,122,63,0.1)" stroke="#1a7a3f" stroke-width="1"/>
+      <text x="475" y="185" font-family="DM Mono" font-size="10" fill="#b51b1b">TR₁</text>
+      <text x="505" y="240" font-family="DM Mono" font-size="10" fill="#1a7a3f">TR₂</text>
+      <text x="473" y="334" font-family="DM Mono" font-size="11" fill="#b51b1b">P↓ → TR↓</text>
+      <!-- Summary table -->
+      <rect x="720" y="40" width="245" height="230" rx="4" fill="var(--bg2,#f3f0ea)" stroke="#ddd9d0" stroke-width="1.5"/>
+      <text x="840" y="62" font-family="Cormorant Garamond" font-size="14" font-weight="700" fill="#1a1810" text-anchor="middle">PED Summary</text>
+      <line x1="730" y1="70" x2="955" y2="70" stroke="#ddd9d0" stroke-width="1"/>
+      <text x="735" y="90" font-family="DM Mono" font-size="11" fill="#3d3a30">|PED|</text>
+      <text x="800" y="90" font-family="DM Mono" font-size="11" fill="#3d3a30">P rises→TR</text>
+      <text x="895" y="90" font-family="DM Mono" font-size="11" fill="#3d3a30">P falls→TR</text>
+      <line x1="730" y1="96" x2="955" y2="96" stroke="#ddd9d0" stroke-width="1"/>
+      <text x="735" y="112" font-family="DM Sans" font-size="11" fill="#1b5cb5">&gt; 1 (elastic)</text>
+      <text x="810" y="112" font-family="DM Sans" font-size="11" fill="#b51b1b">Falls ↓</text>
+      <text x="905" y="112" font-family="DM Sans" font-size="11" fill="#1a7a3f">Rises ↑</text>
+      <text x="735" y="132" font-family="DM Sans" font-size="11" fill="#b5841b">= 1 (unitary)</text>
+      <text x="810" y="132" font-family="DM Sans" font-size="11" fill="#8a8070">No change</text>
+      <text x="905" y="132" font-family="DM Sans" font-size="11" fill="#8a8070">No change</text>
+      <text x="735" y="152" font-family="DM Sans" font-size="11" fill="#b51b1b">&lt; 1 (inelastic)</text>
+      <text x="810" y="152" font-family="DM Sans" font-size="11" fill="#1a7a3f">Rises ↑</text>
+      <text x="905" y="152" font-family="DM Sans" font-size="11" fill="#b51b1b">Falls ↓</text>
+      <line x1="730" y1="160" x2="955" y2="160" stroke="#ddd9d0" stroke-width="1"/>
+      <text x="735" y="180" font-family="DM Mono" font-size="10" fill="#3d3a30">More elastic if:</text>
+      <text x="735" y="195" font-family="DM Sans" font-size="10" fill="#3d3a30">• Many substitutes</text>
+      <text x="735" y="210" font-family="DM Sans" font-size="10" fill="#3d3a30">• Luxury good</text>
+      <text x="735" y="225" font-family="DM Sans" font-size="10" fill="#3d3a30">• Long time period</text>
+      <text x="735" y="240" font-family="DM Sans" font-size="10" fill="#3d3a30">• Large % of income</text>
+      <text x="735" y="255" font-family="DM Mono" font-size="10" fill="#3d3a30">More inelastic if:</text>
+      <text x="735" y="270" font-family="DM Sans" font-size="10" fill="#3d3a30">• Addictive / necessity</text>
+    </svg>
+    <div class="d-explain">
+      <strong>Elastic demand (left panel):</strong> A small price fall causes a large quantity rise → TR increases. Firms in competitive markets should cut prices to gain revenue.<br>
+      <strong>Inelastic demand (right panel):</strong> A price fall causes only a small quantity rise → TR falls. Firms with inelastic demand (strong brands, addictive goods) can raise prices to increase TR.
+      <div class="exam-tip">The PED-TR relationship is tested every year. Key logic: elastic demand → consumers very sensitive to price → volume effect dominates. Always give a numerical example: "If PED = -2 and price rises 10%, quantity falls 20% → TR falls."</div>
+    </div>
+  </div>
+</div>
+
+<!-- DIAGRAM 12: PES -->
+<div class="diagram-card wide">
+  <div class="d-header"><span class="d-num">1.12</span><span class="d-title">Price Elasticity of Supply — Elastic vs Inelastic</span></div>
+  <div class="d-body">
+    <svg viewBox="0 0 720 320" xmlns="http://www.w3.org/2000/svg">
+      <defs><marker id="arr12" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#3d3a30"/></marker></defs>
+      <!-- ELASTIC Supply -->
+      <text x="155" y="20" font-family="Cormorant Garamond" font-size="15" fill="#1a7a3f" font-weight="700" text-anchor="middle">Elastic Supply (PES &gt; 1)</text>
+      <line x1="35" y1="285" x2="290" y2="285" stroke="#3d3a30" stroke-width="1.5" marker-end="url(#arr12)"/>
+      <line x1="35" y1="285" x2="35" y2="25" stroke="#3d3a30" stroke-width="1.5" marker-end="url(#arr12)"/>
+      <text x="295" y="289" font-family="DM Sans" font-size="12" fill="#3d3a30">Q</text>
+      <text x="25" y="20" font-family="DM Sans" font-size="12" fill="#3d3a30">P</text>
+      <!-- Elastic supply - gentle slope (nearly horizontal) -->
+      <line x1="60" y1="220" x2="260" y2="100" stroke="#1a7a3f" stroke-width="3"/>
+      <text x="263" y="98" font-family="DM Sans" font-size="12" fill="#1a7a3f" font-weight="700">S (elastic)</text>
+      <!-- P changes -->
+      <line x1="35" y1="200" x2="290" y2="200" stroke="#8a8070" stroke-width="1" stroke-dasharray="3,3"/>
+      <line x1="35" y1="155" x2="290" y2="155" stroke="#8a8070" stroke-width="1" stroke-dasharray="3,3"/>
+      <!-- Elastic S: y = 220 + (100-220)/(260-60)*(x-60) = 220 - 0.6*(x-60) -->
+      <!-- At y=200: x = 60+(220-200)/0.6 = 60+33.3 = 93.3 -->
+      <!-- At y=155: x = 60+(220-155)/0.6 = 60+108.3 = 168.3 -->
+      <line x1="93" y1="200" x2="93" y2="285" stroke="#8a8070" stroke-width="1" stroke-dasharray="3,3"/>
+      <line x1="168" y1="155" x2="168" y2="285" stroke="#8a8070" stroke-width="1" stroke-dasharray="3,3"/>
+      <text x="20" y="204" font-family="DM Sans" font-size="11" fill="#3d3a30">P₁</text>
+      <text x="20" y="159" font-family="DM Sans" font-size="11" fill="#3d3a30">P₂</text>
+      <text x="84" y="298" font-family="DM Sans" font-size="11" fill="#3d3a30">Q₁</text>
+      <text x="159" y="298" font-family="DM Sans" font-size="11" fill="#3d3a30">Q₂</text>
+      <!-- Arrows showing change -->
+      <path d="M35 200 L35 163" stroke="#b5451b" stroke-width="2" marker-end="url(#arr12)"/>
+      <text x="2" y="185" font-family="DM Mono" font-size="9" fill="#b5451b" transform="rotate(-90,2,185)">P↑</text>
+      <path d="M93 272 L160 272" stroke="#1a7a3f" stroke-width="2" marker-end="url(#arr12)"/>
+      <text x="100" y="270" font-family="DM Mono" font-size="9" fill="#1a7a3f">Large Q↑</text>
+
+      <!-- INELASTIC Supply -->
+      <text x="510" y="20" font-family="Cormorant Garamond" font-size="15" fill="#b5451b" font-weight="700" text-anchor="middle">Inelastic Supply (PES &lt; 1)</text>
+      <line x1="380" y1="285" x2="630" y2="285" stroke="#3d3a30" stroke-width="1.5" marker-end="url(#arr12)"/>
+      <line x1="380" y1="285" x2="380" y2="25" stroke="#3d3a30" stroke-width="1.5" marker-end="url(#arr12)"/>
+      <text x="635" y="289" font-family="DM Sans" font-size="12" fill="#3d3a30">Q</text>
+      <text x="370" y="20" font-family="DM Sans" font-size="12" fill="#3d3a30">P</text>
+      <!-- Inelastic supply - steep slope (nearly vertical) -->
+      <line x1="460" y1="260" x2="495" y2="50" stroke="#b5451b" stroke-width="3"/>
+      <text x="498" y="48" font-family="DM Sans" font-size="12" fill="#b5451b" font-weight="700">S (inelastic)</text>
+      <!-- Inelastic S: y = 260 + (50-260)/(495-460)*(x-460) = 260 - 6*(x-460) -->
+      <!-- At y=200: x = 460+(260-200)/6 = 460+10 = 470 -->
+      <!-- At y=130: x = 460+(260-130)/6 = 460+21.7 = 481.7 -->
+      <line x1="380" y1="200" x2="630" y2="200" stroke="#8a8070" stroke-width="1" stroke-dasharray="3,3"/>
+      <line x1="380" y1="130" x2="630" y2="130" stroke="#8a8070" stroke-width="1" stroke-dasharray="3,3"/>
+      <line x1="470" y1="200" x2="470" y2="285" stroke="#8a8070" stroke-width="1" stroke-dasharray="3,3"/>
+      <line x1="482" y1="130" x2="482" y2="285" stroke="#8a8070" stroke-width="1" stroke-dasharray="3,3"/>
+      <text x="365" y="204" font-family="DM Sans" font-size="11" fill="#3d3a30">P₁</text>
+      <text x="365" y="134" font-family="DM Sans" font-size="11" fill="#3d3a30">P₂</text>
+      <text x="464" y="298" font-family="DM Sans" font-size="11" fill="#3d3a30">Q₁</text>
+      <text x="475" y="298" font-family="DM Sans" font-size="11" fill="#3d3a30">Q₂</text>
+      <path d="M380 200 L380 138" stroke="#b5451b" stroke-width="2" marker-end="url(#arr12)"/>
+      <text x="347" y="175" font-family="DM Mono" font-size="9" fill="#b5451b" transform="rotate(-90,347,175)">P↑ a lot</text>
+      <path d="M470 272 L479 272" stroke="#8a8070" stroke-width="2" marker-end="url(#arr12)"/>
+      <text x="460" y="270" font-family="DM Mono" font-size="9" fill="#8a8070">Small Q↑</text>
+      <!-- Factors box -->
+      <rect x="510" y="35" width="205" height="200" rx="4" fill="#f3f0ea" stroke="#ddd9d0" stroke-width="1.5"/>
+      <text x="612" y="55" font-family="Cormorant Garamond" font-size="13" font-weight="700" fill="#1a1810" text-anchor="middle">PES Factors</text>
+      <text x="520" y="72" font-family="DM Mono" font-size="10" fill="#1a7a3f">More elastic if:</text>
+      <text x="520" y="88" font-family="DM Sans" font-size="10" fill="#3d3a30">• Long time period</text>
+      <text x="520" y="103" font-family="DM Sans" font-size="10" fill="#3d3a30">• Spare capacity</text>
+      <text x="520" y="118" font-family="DM Sans" font-size="10" fill="#3d3a30">• Storable goods</text>
+      <text x="520" y="133" font-family="DM Sans" font-size="10" fill="#3d3a30">• Mobile factors</text>
+      <text x="520" y="148" font-family="DM Sans" font-size="10" fill="#3d3a30">• Manufactured goods</text>
+      <line x1="515" y1="155" x2="705" y2="155" stroke="#ddd9d0" stroke-width="1"/>
+      <text x="520" y="170" font-family="DM Mono" font-size="10" fill="#b5451b">More inelastic if:</text>
+      <text x="520" y="186" font-family="DM Sans" font-size="10" fill="#3d3a30">• Short time period</text>
+      <text x="520" y="201" font-family="DM Sans" font-size="10" fill="#3d3a30">• Perishable/primary goods</text>
+      <text x="520" y="216" font-family="DM Sans" font-size="10" fill="#3d3a30">• No spare capacity</text>
+    </svg>
+    <div class="d-explain">
+      <strong>Elastic supply (left):</strong> A small rise in price → large rise in quantity supplied. Firm has spare capacity, storable goods, or mobile factors. TR rises significantly with price.<br>
+      <strong>Inelastic supply (right):</strong> A large rise in price → only small rise in quantity. Common for agricultural goods, scarce land, goods requiring long production times.
+      <div class="exam-tip">In the short run, supply tends to be inelastic (fixed capital). In the long run, all factors can be adjusted → supply more elastic. This distinction is critical for commodity price analysis — supply shocks cause large short-run price spikes that dampen over time.</div>
+    </div>
+  </div>
+</div>
+
+</div><!-- end grid -->
+</main>
+</body>
+</html>
